@@ -1,0 +1,12 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "a0a81f56-debb-46a8-bcad-24c333c30cd2",
+  "Projects": [
+    {
+      "Type": "Process",
+      "ProjectRelativePath": "WorkFlowPractice/project.uiproj",
+      "Id": "ad367e7e-fe6c-4d4c-99e9-7ca37e8f16c1"
+    }
+  ]
+}
