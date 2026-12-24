@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Program Manager(1)",
+  "Type": "Screen",
+  "Id": "7-F8g_RhoEm-HCEsQDtLIA",
+  "Reference": "DBRUqoWT3kuyrcXN_KWF5w/7-F8g_RhoEm-HCEsQDtLIA",
+  "ParentRef": "DBRUqoWT3kuyrcXN_KWF5w/nncECy1e5EubjtqpKomFgA",
+  "Created": "2026-12-24T20:59:40.3978476Z",
+  "Updated": "2026-12-24T21:05:12.6681956Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

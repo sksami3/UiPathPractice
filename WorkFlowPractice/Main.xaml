@@ -1,4 +1,4 @@
-<Activity mc:Ignorable="sap sap2010" x:Class="Main" sap2010:ExpressionActivityEditor.ExpressionActivityEditor="C#" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" sap2010:ExpressionActivityEditor.ExpressionActivityEditor="C#" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
       <x:String>System.Activities</x:String>
@@ -28,6 +28,15 @@
       <x:String>GlobalConstantsNamespace</x:String>
       <x:String>System.Linq.Expressions</x:String>
       <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze.Contracts</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -66,30 +75,32 @@
       <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
       <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
       <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1323,693.6566666666666" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1036,693.6566666666666" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <WriteLine DisplayName="Heading " sap:VirtualizedContainerService.HintSize="680,48" sap2010:WorkflowViewState.IdRef="WriteLine_3" Text="Workflow example starting.....">
+    <WriteLine DisplayName="Heading " sap:VirtualizedContainerService.HintSize="452,57" sap2010:WorkflowViewState.IdRef="WriteLine_3" Text="Workflow example starting.....">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">False</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </WriteLine>
-    <If Condition="False" sap:VirtualizedContainerService.HintSize="680,216" sap2010:WorkflowViewState.IdRef="If_1">
+    <If Condition="False" sap:VirtualizedContainerService.HintSize="452,304" sap2010:WorkflowViewState.IdRef="If_1">
       <If.Then>
-        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="680,96" sap2010:WorkflowViewState.IdRef="Sequence_2">
+        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,108" sap2010:WorkflowViewState.IdRef="Sequence_2">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <WriteLine DisplayName="True Message" sap:VirtualizedContainerService.HintSize="650,48" sap2010:WorkflowViewState.IdRef="WriteLine_5" Text="In true Condition">
+          <WriteLine DisplayName="True Message" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="WriteLine_5" Text="In true Condition">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -99,7 +110,7 @@
         </Sequence>
       </If.Then>
       <If.Else>
-        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="650,24" sap2010:WorkflowViewState.IdRef="Sequence_3">
+        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_3">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -115,5 +126,35 @@
         </Sequence>
       </If.Else>
     </If>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Program Manager(1)" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="452,262" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="Simulate" ScopeGuid="9552e9db-68d6-45a1-a1ce-f9efd7676ed7" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_4">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-1928, -8, 1936, 1048" BrowserType="Firefox" ContentHash="nKQqmWdhy0mLYB-wXe1hcg" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFNElEQVRYR8WXW2wUVRjHf2d2dku7W7bQaqEIAhKQYm1JfJBLUR9MDEqAPqCJl0AClqhBjA/4oEFMRGM0kpAI6oPGBC8xSi0Go4mhQJFIFIoWQYhCa7S0QO/b2+7MZ87M7uzs9pqI4deczOnZ7zvff875zmUUE0REKoA1wL3APd4PmRwG6oAapVSD1zoGyquNgoisB7YC5V7jxDgN7FJKfei1jMCoAkRkNqCdR3vbiaJHZb1S6pLX4mNEASKih1oHj3qN/42upIgaryXJMAHJIf/Aa/DzQz0cq4dfGqCtFUQ3Gm43xdOQ8nJYVolacnfKI5sN2VOSISD55vu9hhSNJ+HtndDaCnHT9RLlFhUAAs5TjACin9OmY2x9ClW2yOvCx1r/SHgCknOuMzdz2D9/HWq+gN6Q+/9QKB1cuystyC2CQgJBxAg6pmrVAxgbH3f90ujpqEjlhF+AXj6ZCffxC3D0a+jOhaFAsowhIDUKKQFzZmG8+hKE85IdehxWSunl7AoYcd6/2wI/74e+IFyNQL8JAyb05oBtgKVdTTB0YNOpi6GFGI6AMYKncPIhJUAPfXqdt9VC3WPQnA+TbGjNh5YwGALmXKjaBEsqIRxx7WMxOP4j9r7P4Gon3DZ3vOCa00qpCpXc4U55zZoj8+HyZYgFIRZyBfQG4c4qWLctHTibWAz56iBq9YPjBU+xWAt4GdjuNXUcgN/XQZ8BA7oE4FoI8qvgkb2e2XVihxaQmXwXn4SufZAAepT7jE2BlY0Qul77ksdhLcDZTjzOlsJgkxs4VQqfhoVveCZ+fmr2qpmIzvB017peElVMK/AWnsMwAdKQ62Sycpaa2xHzvoHJlZ6Nn8WvedVMst5Ls7kSqivHFTDJ2dmU3uFsG1EKVaqH/1bPxs+oAvzoEEqxebmML8A+FUKpoCPA+6n0DCo0y61nMSEBSaqXu6PgZ7iAk6YT3CaABVgI5rxvCeav8Gz8aAGCnZwrjXL+0qTrExPQOA8ZaqJX7zkqQLttkVu8haKZb3k2fvYe1e7+LtyAtb9Ci971JyAgYxkmLm3AuvYRAxgMCgwCV40CysovYAYKUmZj0jMAK98RerWzgyvi/UfhrsyZdJZhxkYU76yh7UIVHQI2ijaBZjtI4dQ1rF7wacpsTHYdj/HuUYVlWISsEEoMRAmN25InahpnIxq2FZ9qmE3zQBM5KNoFLskk2iWXhTc9wcNzXyFi5nu22ew58zfbj/RiWjnYyiY8FCUnHmbNHQF2rnRPSR+LnbHJPoy6u+s49Nt9dIqiSwwuSph2O48OCTMUKmfj7GruL1pG1AynXKht+YPd585T39JPqH8mZiKXYCLPERCwghzalM+MqD85k4eRro10HNddfI5D/+yhS4I0SZRuCdMjYVqtYgYJESeHuB0hEphMZ9xC4lEYnA4SQPXPJJAIE0qECQ5OpbqskB0rhuVP+jjWZCejZt/5ar5sraVFCrHEpMOeQo8UkUBhSQ42QRK2nihBrDD2wHRQNgyWYPaXYBkJKiK3cGxtqddnkswLiWa0K9nu88/yyeXv6bPz6HNGoYiEmFiYjgBb9IYVcARIIoxYEUcAiTCrSubw3tIyoiF9b/QY+UqmGe1SeqLzJM+ffZM/+7vplyiCgeiLKArb1rcgvWRyECsXiU8lIjN48fYlPLNgvteHj5EvpSlGyocUB6+c4MCVBuo7zvHXwDXHXcRwpmByoICl0QpWFS/ioZvLiAZzPD8fY1/LU9zQDxOfiBv3aebnhn2cZvN/fZ7/C+T0M/VuWOGOAAAAAElFTkSuQmCC" InformativeScreenshot="98fbe2868d06eb12a486582ae453d5b1.jpg" Reference="DBRUqoWT3kuyrcXN_KWF5w/7-F8g_RhoEm-HCEsQDtLIA" Selector="&lt;html app='firefox.exe' title='Google' /&gt;" Url="https://www.google.com/" Version="V3">
+          <uix:TargetApp.SapInfo>
+            <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+          </uix:TargetApp.SapInfo>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
   </Sequence>
 </Activity>
